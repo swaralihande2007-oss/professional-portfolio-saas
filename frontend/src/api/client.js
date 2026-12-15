@@ -1,4 +1,4 @@
-const API_BASE_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const API_BASE_URL = `${(import.meta.env.VITE_API_URL || '').replace(/\/$/, '')}/api`;
 
 const TOKEN_KEY = 'foliocraft_token';
 
